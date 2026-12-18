@@ -1,0 +1,1241 @@
+{
+  "version": 1,
+  "groups": [
+    "生还者",
+    "特感",
+    "主武器",
+    "副武器",
+    "近战武器",
+    "医疗与投掷物",
+    "过场海报",
+    "手电筒",
+    "主菜单/主页"
+  ],
+  "items": [
+    {
+      "id": "survivor_bill",
+      "group": "生还者",
+      "name": "Bill（比尔）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_namvet.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_bill.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/select_bill.vtf",
+          "materials/vgui/s_panel_namvet.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/namvet/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_francis",
+      "group": "生还者",
+      "name": "Francis（弗朗西斯）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_biker.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_francis.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/select_francis.vtf",
+          "materials/vgui/s_panel_biker.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/biker/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_louis",
+      "group": "生还者",
+      "name": "Louis（路易斯）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_manager.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_louis.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/select_louis.vtf",
+          "materials/vgui/s_panel_manager.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/manager/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_zoey",
+      "group": "生还者",
+      "name": "Zoey（佐伊）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_teenangst.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_zoey.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/select_zoey.vtf",
+          "materials/vgui/s_panel_teenangst.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/teengirl/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_coach",
+      "group": "生还者",
+      "name": "Coach（教练）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_coach.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_coach_new.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/s_panel_coach.vtf",
+          "materials/vgui/s_panel_coach.vtf",
+          "materials/vgui/s_panel_lobby_coach.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/coach/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_nick",
+      "group": "生还者",
+      "name": "Nick（尼克）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_gambler.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_gambler_new.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/s_panel_gambler.vtf",
+          "materials/vgui/s_panel_gambler.vtf",
+          "materials/vgui/s_panel_lobby_gambler.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/gambler/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_ellis",
+      "group": "生还者",
+      "name": "Ellis（埃利斯）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_mechanic.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_mechanic_new.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/s_panel_mechanic.vtf",
+          "materials/vgui/s_panel_mechanic.vtf",
+          "materials/vgui/s_panel_lobby_mechanic.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/mechanic/*"
+        ]
+      }
+    },
+    {
+      "id": "survivor_rochelle",
+      "group": "生还者",
+      "name": "Rochelle（罗雪儿）",
+      "slots": {
+        "模型": [
+          "models/survivors/survivor_producer.mdl"
+        ],
+        "第一人称手臂": [
+          "models/weapons/arms/v_arms_producer_new.mdl"
+        ],
+        "头像/HUD": [
+          "materials/vgui/s_panel_producer.vtf",
+          "materials/vgui/s_panel_producer.vtf",
+          "materials/vgui/s_panel_lobby_producer.vtf"
+        ],
+        "语音": [
+          "sound/player/survivor/voice/producer/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_boomer",
+      "group": "特感",
+      "name": "Boomer（吐酸者）",
+      "slots": {
+        "模型": [
+          "models/infected/boomer.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/boomer/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_charger",
+      "group": "特感",
+      "name": "Charger（冲锋者）",
+      "slots": {
+        "模型": [
+          "models/infected/charger.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/charger/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_hunter",
+      "group": "特感",
+      "name": "Hunter（猎人）",
+      "slots": {
+        "模型": [
+          "models/infected/hunter.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/hunter/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_jockey",
+      "group": "特感",
+      "name": "Jockey（骑师）",
+      "slots": {
+        "模型": [
+          "models/infected/jockey.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/jockey/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_smoker",
+      "group": "特感",
+      "name": "Smoker（烟鬼）",
+      "slots": {
+        "模型": [
+          "models/infected/smoker.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/smoker/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_spitter",
+      "group": "特感",
+      "name": "Spitter（呕吐者）",
+      "slots": {
+        "模型": [
+          "models/infected/spitter.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/spitter/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_tank",
+      "group": "特感",
+      "name": "Tank（坦克）",
+      "slots": {
+        "模型": [
+          "models/infected/hulk.mdl"
+        ],
+        "语音/音效": [
+          "sound/player/tank/*",
+          "sound/music/tank/*"
+        ]
+      }
+    },
+    {
+      "id": "infected_witch",
+      "group": "特感",
+      "name": "Witch（女巫）",
+      "slots": {
+        "模型": [
+          "models/infected/witch.mdl"
+        ],
+        "语音/音效": [
+          "sound/npc/witch/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_m16",
+      "group": "主武器",
+      "name": "M16 步枪",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_rifle.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_rifle_m16a2.mdl"
+        ],
+        "音效": [
+          "sound/weapons/rifle/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_rifle.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_ak47",
+      "group": "主武器",
+      "name": "AK-47",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_rifle_ak47.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_rifle_ak47.mdl"
+        ],
+        "音效": [
+          "sound/weapons/rifle_ak47/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_rifle_ak47.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_desert_rifle",
+      "group": "主武器",
+      "name": "SCAR / Desert Rifle",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_desert_rifle.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_desert_rifle.mdl"
+        ],
+        "音效": [
+          "sound/weapons/rifle_desert/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_rifle_desert.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_sg552",
+      "group": "主武器",
+      "name": "SG552",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_rif_sg552.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_rifle_sg552.mdl"
+        ],
+        "音效": [
+          "sound/weapons/sg552/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_rifle_sg552.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_m60",
+      "group": "主武器",
+      "name": "M60",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_m60.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_m60.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_rifle_m60.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_hunting_rifle",
+      "group": "主武器",
+      "name": "猎枪 Hunting Rifle",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_huntingrifle.mdl"
+        ],
+        "音效": [
+          "sound/weapons/hunting_rifle/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_hunting_rifle.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_military_sniper",
+      "group": "主武器",
+      "name": "军用狙击枪",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_sniper_military.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_sniper_military.mdl"
+        ],
+        "音效": [
+          "sound/weapons/sniper_military/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_scout",
+      "group": "主武器",
+      "name": "Scout 狙击枪",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_snip_scout.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_sniper_scout.mdl"
+        ],
+        "音效": [
+          "sound/weapons/scout/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_awp",
+      "group": "主武器",
+      "name": "AWP 狙击枪",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_snip_awp.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_sniper_awp.mdl"
+        ],
+        "音效": [
+          "sound/weapons/awp/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_pumpshotgun",
+      "group": "主武器",
+      "name": "木喷 / Pump Shotgun",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_pumpshotgun.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_pumpshotgun_a.mdl"
+        ],
+        "音效": [
+          "sound/weapons/shotgun/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_pumpshotgun.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_chrome_shotgun",
+      "group": "主武器",
+      "name": "铁喷 / Chrome Shotgun",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_shotgun_chrome.mdl"
+        ],
+        "音效": [
+          "sound/weapons/shotgun_chrome/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_shotgun_chrome.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_shotgun_spas",
+      "group": "主武器",
+      "name": "连喷 / SPAS",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_shotgun_spas.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_shotgun_spas.mdl"
+        ],
+        "音效": [
+          "sound/weapons/auto_shotgun_spas/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_shotgun_spas.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_autoshotgun",
+      "group": "主武器",
+      "name": "一代连喷 / Auto Shotgun",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_autoshotgun.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_autoshot_m4super.mdl"
+        ],
+        "音效": [
+          "sound/weapons/auto_shotgun/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_autoshotgun.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_grenade_launcher",
+      "group": "主武器",
+      "name": "榴弹发射器 M320",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_grenade_launcher.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_grenade_launcher.mdl"
+        ],
+        "音效": [
+          "sound/weapons/grenade_launcher/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_grenade_launcher.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_smg",
+      "group": "主武器",
+      "name": "SMG",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_smg.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_smg_a.mdl"
+        ],
+        "音效": [
+          "sound/weapons/smg/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_silenced_smg",
+      "group": "主武器",
+      "name": "消音 SMG",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_silenced_smg.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_smg_uzi.mdl"
+        ],
+        "音效": [
+          "sound/weapons/smg_silenced/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_mp5",
+      "group": "主武器",
+      "name": "MP5",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_smg_mp5.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_smg_mp5.mdl"
+        ],
+        "音效": [
+          "sound/weapons/mp5navy/*"
+        ]
+      }
+    },
+    {
+      "id": "weapon_pistol",
+      "group": "副武器",
+      "name": "手枪 Pistol",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_pistol.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_pistol_a.mdl"
+        ],
+        "音效": [
+          "sound/weapons/pistol/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_pistol.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_magnum",
+      "group": "副武器",
+      "name": "马格南 Magnum",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_desert_eagle.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_desert_eagle.mdl"
+        ],
+        "音效": [
+          "sound/weapons/magnum/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_pistol_magnum.vtf"
+        ]
+      }
+    },
+    {
+      "id": "weapon_dual_pistols",
+      "group": "副武器",
+      "name": "双持手枪",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_dual_pistola.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_pistol_a_dual.mdl"
+        ],
+        "音效": [
+          "sound/weapons/dual_pistol/*"
+        ]
+      }
+    },
+    {
+      "id": "melee_bat",
+      "group": "近战武器",
+      "name": "棒球棍",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_bat.mdl",
+          "models/weapons/melee/w_bat.mdl"
+        ],
+        "音效": [
+          "sound/weapons/bat/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_baseball_bat.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_cricket_bat",
+      "group": "近战武器",
+      "name": "板球棍",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_cricket_bat.mdl",
+          "models/weapons/melee/w_cricket_bat.mdl"
+        ],
+        "音效": [
+          "sound/weapons/bat/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_cricket_bat.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_crowbar",
+      "group": "近战武器",
+      "name": "撬棍",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_crowbar.mdl",
+          "models/weapons/melee/w_crowbar.mdl"
+        ],
+        "音效": [
+          "sound/weapons/crowbar/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_crowbar.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_electric_guitar",
+      "group": "近战武器",
+      "name": "电吉他",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_electric_guitar.mdl",
+          "models/weapons/melee/w_electric_guitar.mdl"
+        ],
+        "音效": [
+          "sound/weapons/guitar/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_electric_guitar.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_fireaxe",
+      "group": "近战武器",
+      "name": "消防斧",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_fireaxe.mdl",
+          "models/weapons/melee/w_fireaxe.mdl"
+        ],
+        "音效": [
+          "sound/weapons/axe/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_fireaxe.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_frying_pan",
+      "group": "近战武器",
+      "name": "平底锅",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_frying_pan.mdl",
+          "models/weapons/melee/w_frying_pan.mdl"
+        ],
+        "音效": [
+          "sound/weapons/pan/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_frying_pan.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_golfclub",
+      "group": "近战武器",
+      "name": "高尔夫球杆",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_golfclub.mdl",
+          "models/weapons/melee/w_golfclub.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_golfclub.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_katana",
+      "group": "近战武器",
+      "name": "武士刀",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_katana.mdl",
+          "models/weapons/melee/w_katana.mdl"
+        ],
+        "音效": [
+          "sound/weapons/katana/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_katana.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_machete",
+      "group": "近战武器",
+      "name": "砍刀",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_machete.mdl",
+          "models/weapons/melee/w_machete.mdl"
+        ],
+        "音效": [
+          "sound/weapons/machete/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_machete.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_chainsaw",
+      "group": "近战武器",
+      "name": "电锯",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_chainsaw.mdl",
+          "models/weapons/melee/w_chainsaw.mdl"
+        ],
+        "音效": [
+          "sound/weapons/chainsaw/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_chainsaw.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_pitchfork",
+      "group": "近战武器",
+      "name": "干草叉",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_pitchfork.mdl",
+          "models/weapons/melee/w_pitchfork.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_pitchfork.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_shovel",
+      "group": "近战武器",
+      "name": "铁铲",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_shovel.mdl",
+          "models/weapons/melee/w_shovel.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_shovel.vtf"
+        ]
+      }
+    },
+    {
+      "id": "melee_tonfa",
+      "group": "近战武器",
+      "name": "警棍 Tonfa",
+      "slots": {
+        "模型": [
+          "models/weapons/melee/v_tonfa.mdl",
+          "models/weapons/melee/w_tonfa.mdl"
+        ],
+        "音效": [
+          "sound/weapons/tonfa/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_tonfa.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_medkit",
+      "group": "医疗与投掷物",
+      "name": "医疗包 Medkit",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_medkit.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_medkit.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_medkit.vtf",
+          "materials/vgui/hud/icon_first_aid_kit.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_painpills",
+      "group": "医疗与投掷物",
+      "name": "止痛药 Pain Pills",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_painpills.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_painpills.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_painpills.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_adrenaline",
+      "group": "医疗与投掷物",
+      "name": "肾上腺素 Adrenaline",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_adrenaline.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_adrenaline.mdl"
+        ],
+        "音效": [
+          "sound/weapons/adrenaline/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_adrenaline.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_defibrillator",
+      "group": "医疗与投掷物",
+      "name": "电击器 Defibrillator",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_defibrillator.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_defibrillator.mdl"
+        ],
+        "音效": [
+          "sound/weapons/defibrillator/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_defibrillator.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_molotov",
+      "group": "医疗与投掷物",
+      "name": "燃烧瓶 Molotov",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_molotov.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_molotov.mdl"
+        ],
+        "音效": [
+          "sound/weapons/molotov/*"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_molotov.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_pipebomb",
+      "group": "医疗与投掷物",
+      "name": "土制炸弹 Pipe Bomb",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_pipebomb.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_pipebomb.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_pipebomb.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_vomitjar",
+      "group": "医疗与投掷物",
+      "name": "胆汁 Bile Jar",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_bile_flask.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_bile_flask.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_vomitjar.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_incendiary_ammo",
+      "group": "医疗与投掷物",
+      "name": "燃烧弹药盒",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_incendiary_ammopack.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_incendiary_ammopack.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_upgradepack_incendiary.vtf"
+        ]
+      }
+    },
+    {
+      "id": "item_explosive_ammo",
+      "group": "医疗与投掷物",
+      "name": "高爆弹药盒",
+      "slots": {
+        "第一人称模型": [
+          "models/v_models/v_explosive_ammopack.mdl"
+        ],
+        "第三人称模型": [
+          "models/w_models/weapons/w_eq_explosive_ammopack.mdl"
+        ],
+        "HUD图标": [
+          "materials/vgui/hud/icon_upgradepack_explosive.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_bloodharvest",
+      "group": "过场海报",
+      "name": "加载海报 - Blood Harvest",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_bloodharvest.vtf",
+          "materials/vgui/loadingscreen_bloodharvest_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_campaign1",
+      "group": "过场海报",
+      "name": "加载海报 - 战役1 / No Mercy",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_campaign1.vtf",
+          "materials/vgui/loadingscreen_campaign1_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_campaign4",
+      "group": "过场海报",
+      "name": "加载海报 - 战役4 / Dead Air",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_campaign4.vtf",
+          "materials/vgui/loadingscreen_campaign4_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_coldstream",
+      "group": "过场海报",
+      "name": "加载海报 - Cold Stream",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_coldstream.vtf",
+          "materials/vgui/loadingscreen_coldstream_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_crashcourse",
+      "group": "过场海报",
+      "name": "加载海报 - Crash Course",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_crashcourse.vtf",
+          "materials/vgui/loadingscreen_crashcourse_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_darkcarnival",
+      "group": "过场海报",
+      "name": "加载海报 - Dark Carnival",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_darkcarnival.vtf",
+          "materials/vgui/loadingscreen_darkcarnival_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_deadair",
+      "group": "过场海报",
+      "name": "加载海报 - Dead Air",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_deadair.vtf",
+          "materials/vgui/loadingscreen_deadair_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_deathtoll",
+      "group": "过场海报",
+      "name": "加载海报 - Death Toll",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_deathtoll.vtf",
+          "materials/vgui/loadingscreen_deathtoll_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_default",
+      "group": "过场海报",
+      "name": "加载海报 - 默认加载画面",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_default.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_laststand",
+      "group": "过场海报",
+      "name": "加载海报 - The Last Stand",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_laststand.vtf",
+          "materials/vgui/loadingscreen_laststand_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_nomercy",
+      "group": "过场海报",
+      "name": "加载海报 - No Mercy",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_nomercy.vtf",
+          "materials/vgui/loadingscreen_nomercy_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_swampfever",
+      "group": "过场海报",
+      "name": "加载海报 - Swamp Fever",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_swampfever.vtf",
+          "materials/vgui/loadingscreen_swampfever_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_the_sacrifice",
+      "group": "过场海报",
+      "name": "加载海报 - The Sacrifice",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_the_sacrifice.vtf",
+          "materials/vgui/loadingscreen_the_sacrifice_standard.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_theparish",
+      "group": "过场海报",
+      "name": "加载海报 - The Parish",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_theparish.vtf",
+          "materials/vgui/loadingscreen_theparish_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "poster_thepassing",
+      "group": "过场海报",
+      "name": "加载海报 - The Passing",
+      "slots": {
+        "海报": [
+          "materials/vgui/loadingscreen_thepassing.vtf",
+          "materials/vgui/loadingscreen_thepassing_widescreen.vtf"
+        ]
+      }
+    },
+    {
+      "id": "flashlight",
+      "group": "手电筒",
+      "name": "手电筒光斑",
+      "slots": {
+        "光斑": [
+          "materials/effects/flashlight001.vtf",
+          "materials/effects/flashlight001_infected.vtf"
+        ]
+      }
+    },
+    {
+      "id": "main_menu",
+      "group": "主菜单/主页",
+      "name": "主菜单背景",
+      "slots": {
+        "主菜单图": [
+          "materials/vgui/background_infected.vtf",
+          "materials/vgui/background_survivor.vtf",
+          "materials/vgui/menu_backgroud_top.vtf",
+          "materials/vgui/menu_backgroud_bottom.vtf"
+        ],
+        "主页视频": [
+          "media/l4d2_background01.bik",
+          "media/l4d2_background02.bik",
+          "media/l4d2_background03.bik",
+          "media/l4d2_background04.bik",
+          "media/l4d2_background05.bik",
+          "media/l4d2_intro.bik",
+          "media/l4d2_upsell.bik",
+          "media/valve.bik"
+        ]
+      }
+    }
+  ],
+  "templates": [
+    {
+      "id": "loading_default",
+      "name": "默认加载海报",
+      "path": "materials/vgui/loadingscreen_default.vtf"
+    },
+    {
+      "id": "loading_c1",
+      "name": "战役加载图 c1",
+      "path": "materials/vgui/maps/c1.vtf"
+    },
+    {
+      "id": "avatar_bill",
+      "name": "Bill 头像",
+      "path": "materials/vgui/select_bill.vtf"
+    },
+    {
+      "id": "avatar_coach",
+      "name": "Coach 头像面板",
+      "path": "materials/vgui/s_panel_coach.vtf"
+    },
+    {
+      "id": "flashlight",
+      "name": "手电筒光斑",
+      "path": "materials/effects/flashlight001.vtf"
+    },
+    {
+      "id": "medkit_icon",
+      "name": "医疗包 HUD 图标",
+      "path": "materials/vgui/hud/icon_medkit.vtf"
+    },
+    {
+      "id": "menu_survivor",
+      "name": "主菜单背景-幸存者",
+      "path": "materials/vgui/background_survivor.vtf"
+    },
+    {
+      "id": "menu_infected",
+      "name": "主菜单背景-感染者",
+      "path": "materials/vgui/background_infected.vtf"
+    }
+  ]
+}
